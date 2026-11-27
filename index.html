@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loopday: your AI strength coach</title>
+<meta name="description" content="A strength coach that plans around your week. Loopday builds your plan, adapts today's session and guides every set.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1e23">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loopday: your AI strength coach">
+<meta property="og:description" content="A strength coach that plans around your week.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="Loopday home">Loopday</a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#session">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="nav__cta" href="https://apps.apple.com/us/app/loopday/id6754866075">Download</a>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero -->
+  <section class="hero" aria-label="Introduction">
+    <picture class="hero__media">
+      <img src="assets/img/hero-portrait.webp" alt="A woman holding a dumbbell in a goblet squat in a grey studio" fetchpriority="high">
+    </picture>
+    <div class="hero__shade"></div>
+    <div class="hero__inner wrap">
+      <div class="hero__copy">
+        <p class="badge"><span class="badge__ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1c.5 5.6 4.9 10.3 11 11-6.1.7-10.5 5.4-11 11-.5-5.6-4.9-10.3-11-11 6.1-.7 10.5-5.4 11-11z"/></svg></span>AI strength coach for iPhone</p>
+        <h1 class="display" data-split>A strength coach that plans around your week.</h1>
+        <p class="lede">Loopday builds your plan, reshapes today's session to fit your day and guides every set.</p>
+        <div class="hero__actions">
+          <a class="store" href="https://apps.apple.com/us/app/loopday/id6754866075" aria-label="Download on the App Store">
+            <svg viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9C3.5 4.8 1.9 5.8 1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-2.9-4.3zM11.5 3c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="qr-card qr-card--inline" href="https://apps.apple.com/us/app/loopday/id6754866075" aria-label="Scan to download Loopday">
+            <img src="assets/img/qr.svg" alt="">
+            <span>Scan with your<br>iPhone camera</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Manifesto -->
+  <section class="manifesto wrap" aria-label="Why Loopday">
+    <p class="manifesto__text" id="manifesto">Most plans assume a perfect week. Loopday plans for the one you have.</p>
+  </section>
+
+  <!-- 3. One session (sticky) -->
+  <section class="session" id="session" aria-label="One session, start to finish">
+    <div class="session__sticky">
+      <div class="session__stage wrap" id="stage" data-step="0">
+        <aside class="steps" aria-label="Steps">
+          <p class="eyebrow">One session</p>
+          <ol class="steps__list">
+            <li><button data-go="0"><span>01</span>Plan</button></li>
+            <li><button data-go="1"><span>02</span>Adapt</button></li>
+            <li><button data-go="2"><span>03</span>Guide</button></li>
+            <li><button data-go="3"><span>04</span>Rest</button></li>
+          </ol>
+          <div class="steps__bar"><i></i></div>
+        </aside>
+
+        <div class="panel">
+          <div class="panel__bg" style="--img:url(assets/img/blur-07.webp)"></div>
+          <div class="panel__bg" style="--img:url(assets/img/blur-03.webp)"></div>
+          <div class="panel__bg" style="--img:url(assets/img/blur-04.webp)"></div>
+          <div class="panel__bg panel__bg--warm" style="--img:url(assets/img/blur-18.webp)"></div>
+
+          <div class="phone phone--stage">
+            <div class="phone__screen">
+              <div class="strip">
+                <img src="assets/screens/plan.webp" alt="Loopday plan: 4 days a week, 45 minutes, at the gym">
+                <img src="assets/screens/adjust.webp" alt="Adjust today sheet with time, place and effort">
+                <img src="assets/screens/player.webp" alt="Workout player showing incline dumbbell press, set 1 of 3">
+                <img src="assets/screens/lock.webp" alt="Lock screen with a rest timer Live Activity">
+              </div>
+              
+            </div>
+          </div>
+
+          <div class="captions">
+            <div class="cap">
+              <h2 class="h2">Your week, built around your days.</h2>
+              <p>Pick the days you train. Loopday plans the rest.</p>
+              <span class="chip">Mon · Tue · Thu · Sat</span>
+            </div>
+            <div class="cap">
+              <h2 class="h2">Short on time? Today reshapes to fit.</h2>
+              <p>Set time, place and effort, and the session adjusts.</p>
+              <span class="chip">30 min · At home · My usual</span>
+            </div>
+            <div class="cap">
+              <h2 class="h2">Every set, shown as you lift.</h2>
+              <p>Video, reps and weight for each move.</p>
+              <span class="chip">Set 1 of 3 · 10 × 25 kg</span>
+            </div>
+            <div class="cap">
+              <h2 class="h2">Rest, and we keep count.</h2>
+              <p>The timer stays on your lock screen between sets.</p>
+              <span class="chip">Rest 1:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- dark to light -->
+  <div class="tone" id="toLight" aria-hidden="true"></div>
+
+  <!-- 4. Bento -->
+  <section class="features wrap" id="features" aria-label="Features">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow">Inside the app</p>
+      <h2 class="h1">Everything in a session. Nothing extra.</h2>
+    </header>
+
+    <div class="bento">
+      <article class="card card--dark card--a" data-reveal>
+        <div class="card__text">
+          <h3>Today, already decided.</h3>
+          <p>Open the app and your session is waiting, sized to your week.</p>
+        </div>
+        <div class="phone phone--peek">
+          <div class="phone__screen"><img src="assets/screens/home.webp" alt="Loopday home screen with today's upper body session"></div>
+        </div>
+      </article>
+
+      <article class="card card--white card--b" data-reveal>
+        <div class="card__text">
+          <h3>Time, place, effort.</h3>
+          <p>Change any of them and today's session rebuilds.</p>
+        </div>
+        <img class="card__ui" src="assets/screens/adjust-sheet.webp" alt="Adjust today: 30 min, at home, my usual">
+      </article>
+
+      <article class="card card--photo card--c" data-reveal>
+        <img src="assets/img/bench.webp" alt="A man pressing dumbbells on an incline bench">
+        <div class="card__text card__text--over">
+          <h3>Video for every move.</h3>
+        </div>
+      </article>
+
+      <article class="card card--dark card--d" data-reveal>
+        <div class="timer" id="timer" aria-label="Rest timer demo">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="52" class="timer__track"/>
+            <circle cx="60" cy="60" r="52" class="timer__ring" id="timerRing"/>
+          </svg>
+          <div class="timer__num"><span id="timerNum">1:00</span><small>Rest</small></div>
+        </div>
+        <div class="card__text card__text--bottom">
+          <h3>Rest, timed.</h3>
+        </div>
+      </article>
+
+      <article class="card card--dark card--e" data-reveal>
+        <div class="card__text">
+          <h3>Your set, on the lock screen.</h3>
+          <p>A Live Activity counts your rest and shows what's next.</p>
+        </div>
+        <div class="live" aria-label="Live Activity example">
+          <div class="live__top"><span>Resting</span><span>Exercise 1 of 6</span></div>
+          <div class="live__mid">
+            <div><strong>Incline dumbbell press</strong><span>Next: set 2 of 3 · 10 × 25 kg</span></div>
+            <b id="liveNum">1:00</b>
+          </div>
+          <div class="live__bar"><i id="liveBar"></i></div>
+          <div class="live__btns"><span>+15 s</span><span class="is-light">Skip</span></div>
+        </div>
+      </article>
+
+      <article class="card card--white card--f" data-reveal>
+        <div class="card__text">
+          <h3>Strength per lift.</h3>
+          <p>Every lift keeps its own line, so you can see it climb.</p>
+        </div>
+        <div class="chart">
+          <div class="chart__head"><span>Incline dumbbell press</span><strong>25 <small>kg</small></strong></div>
+          <svg viewBox="-6 0 412 140" aria-hidden="true">
+            <path class="chart__grid" d="M0 35H400M0 70H400M0 105H400"/>
+            <path class="chart__line" id="chartLine" d="M4 118 C 60 116, 80 104, 120 100 S 190 92, 220 78 S 290 70, 320 52 S 370 34, 396 26"/>
+            <circle class="chart__dot" cx="396" cy="26" r="5"/>
+          </svg>
+          <div class="chart__foot"><span>Week 1</span><span>Week 6</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. Progress -->
+  <section class="progress wrap" id="progress" aria-label="Progress">
+    <div class="progress__media" data-reveal>
+      <img src="assets/img/seated-press.webp" alt="A man pressing dumbbells overhead in a grey studio">
+      <div class="phone phone--float">
+        <div class="phone__screen">
+          <div class="pswap" id="pswap" data-state="0">
+            <img src="assets/screens/progress.webp" alt="Loopday progress screen with body weight and strength per lift">
+            <img src="assets/screens/plan.webp" alt="Loopday plan: week 1 of 12, the weights rise as you get stronger">
+            <img src="assets/screens/intro.webp" alt="Session intro showing incline dumbbell press at 25 kg, up 2.5 kg from last week">
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="progress__copy">
+      <p class="eyebrow" data-reveal>Progress</p>
+      <h2 class="h1" data-reveal>See the lift go up.</h2>
+      <div class="acc" id="acc">
+        <div class="acc__item is-open">
+          <button class="acc__head" aria-expanded="true">Body weight and strength<span class="acc__icon"></span></button>
+          <div class="acc__body"><p>Log your weight and see the trend, with each lift's weight tracked on its own.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head" aria-expanded="false">A plan that rises with you<span class="acc__icon"></span></button>
+          <div class="acc__body"><p>Your plan runs in weeks. As you get stronger, the weights go up.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head" aria-expanded="false">Every session builds on the last<span class="acc__icon"></span></button>
+          <div class="acc__body"><p>Before you start, each move shows what changed since last week, like +2.5 kg on your press.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Built for training -->
+  <section class="principles wrap" aria-label="Built for training">
+    <header class="section-head" data-reveal>
+      <p class="eyebrow">Built for training</p>
+      <h2 class="h1">Made to stay out of the way.</h2>
+    </header>
+    <div class="principles__grid">
+      <div data-reveal><span class="num">01</span><h3>Plans around your days</h3><p>Tell it when you train and for how long. The week is built around that.</p></div>
+      <div data-reveal><span class="num">02</span><h3>Adapts before you start</h3><p>Less time, a different gym or a low-energy day. Change today in one sheet.</p></div>
+      <div data-reveal><span class="num">03</span><h3>Quiet mid-set</h3><p>Big numbers, one tap to log, and a rest timer you can see from the bench.</p></div>
+    </div>
+  </section>
+
+  <!-- light to dark -->
+  <div class="tone tone--short" id="toDark" aria-hidden="true"></div>
+
+  <!-- 7. FAQ -->
+  <section class="faq wrap" id="faq" aria-label="Questions">
+    <header class="section-head" data-reveal>
+      <h2 class="h1">Questions</h2>
+    </header>
+    <div class="faq__list acc" data-multi>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">What equipment do I need?<span class="acc__icon"></span></button><div class="acc__body"><p>Whatever you have. Choose the gym or home in your plan, and change it for any single day in Adjust today.</p></div></div>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">Is it for beginners?<span class="acc__icon"></span></button><div class="acc__body"><p>Yes. Your plan is built from your goals, schedule, equipment and experience, and every move has a video.</p></div></div>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">How does today's session adapt?<span class="acc__icon"></span></button><div class="acc__body"><p>Open Adjust today and set the time you have, where you are and how you feel. Loopday rebuilds the session to match.</p></div></div>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">Do I need an Apple Watch?<span class="acc__icon"></span></button><div class="acc__body"><p>No. Loopday runs on iPhone. Connecting Apple Health is optional.</p></div></div>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">How much does it cost?<span class="acc__icon"></span></button><div class="acc__body"><p>Loopday is free to download. Some features need a subscription, and prices are shown in the app before you buy.</p></div></div>
+      <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">What happens to my data?<span class="acc__icon"></span></button><div class="acc__body"><p>You can delete your account at any time in Settings, Profile, Delete account. Our privacy policy explains what we keep and why.</p></div></div>
+    </div>
+  </section>
+
+  <!-- 8. Final CTA -->
+  <section class="cta" id="cta" aria-label="Download">
+    <picture class="cta__media">
+      <img src="assets/img/cta-portrait.webp" alt="A woman using a lat pulldown machine" loading="lazy">
+    </picture>
+    <div class="cta__shade"></div>
+    <div class="cta__inner wrap">
+      <h2 class="display" data-reveal>Your next session is ready.</h2>
+      <div class="cta__row" data-reveal>
+        <a class="store" href="https://apps.apple.com/us/app/loopday/id6754866075" aria-label="Download on the App Store">
+          <svg viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9C3.5 4.8 1.9 5.8 1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-2.9-4.3zM11.5 3c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a class="qr-card qr-card--inline" href="https://apps.apple.com/us/app/loopday/id6754866075" aria-label="Scan to download Loopday">
+          <img src="assets/img/qr.svg" alt="">
+          <span>Scan with your<br>iPhone camera</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span class="foot__brand">Loopday</span>
+  <nav aria-label="Legal">
+    <a href="https://onloopday.com/support">Support</a>
+    <a href="https://onloopday.com/privacy-policy">Privacy</a>
+    <a href="https://onloopday.com/terms-of-service">Terms</a>
+    <a href="https://onloopday.com/refund-policy">Refunds</a>
+  </nav>
+  <span class="foot__legal">© 2026 Loopday Labs Private Limited</span>
+</footer>
+
+<a class="pill" id="pill" href="https://apps.apple.com/us/app/loopday/id6754866075">
+  <span class="pill__icon" aria-hidden="true">L</span>
+  <span class="pill__text"><strong>Loopday</strong><small>AI strength coach</small></span>
+  <span class="pill__btn">Get the app</span>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
